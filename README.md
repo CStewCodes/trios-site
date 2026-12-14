@@ -24,7 +24,7 @@ Public marketing site for **TriOS** — iron-distance triathlon training softwar
 | `/terms` | Terms placeholder |
 | `/support` | Support / contact |
 
-Primary CTA → [TriOS app (staging)](https://race-ops-staging-eosin.vercel.app)
+Primary CTA → [TriOS app](https://app.trioscoach.com)
 
 ## Environment variables
 

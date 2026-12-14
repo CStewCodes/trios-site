@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { APP_URL } from "@/lib/app-url";
 
 export const metadata: Metadata = {
   title: "About",
   description:
     "About TriOS — iron-distance / 140.6 triathlon training software. Morning brief clarity, proposal-based plan changes, early access.",
 };
-
-const APP_URL = "https://race-ops-staging-eosin.vercel.app";
 
 export default function AboutPage() {
   return (

@@ -1,6 +1,5 @@
 import Link from "next/link";
-
-const APP_URL = "https://race-ops-staging-eosin.vercel.app";
+import { APP_URL } from "@/lib/app-url";
 
 const featureHighlights = [
   {

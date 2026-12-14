@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
+import { APP_URL } from "@/lib/app-url";
 
 export const metadata: Metadata = {
   title: "FAQ",
   description:
     "Frequently asked questions about TriOS — iron-distance triathlon training software in early access.",
 };
-
-const APP_URL = "https://race-ops-staging-eosin.vercel.app";
 
 const faqs: { q: string; a: ReactNode }[] = [
   {
