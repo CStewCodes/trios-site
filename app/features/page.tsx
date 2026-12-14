@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { APP_URL } from "@/lib/app-url";
 
 export const metadata: Metadata = {
   title: "Features",
   description:
     "TriOS capabilities for iron-distance triathlon training — morning brief, proposal-based planning, closed loop. Early access; integrations roadmap.",
 };
-
-const APP_URL = "https://race-ops-staging-eosin.vercel.app";
 
 const features = [
   {

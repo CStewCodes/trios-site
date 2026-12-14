@@ -1,14 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import WaitlistForm from "@/components/WaitlistForm";
+import { APP_URL } from "@/lib/app-url";
 
 export const metadata: Metadata = {
   title: "Early access",
   description:
     "Join the TriOS early-access waitlist for iron-distance triathlon training software.",
 };
-
-const APP_URL = "https://race-ops-staging-eosin.vercel.app";
 
 export default function EarlyAccessPage() {
   return (

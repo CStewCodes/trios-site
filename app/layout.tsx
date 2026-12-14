@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://trioscoach.com"),
   title: {
     default: "TriOS — Iron-distance triathlon training",
     template: "%s · TriOS",
