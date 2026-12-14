@@ -62,24 +62,28 @@ export default function SupportPage() {
         </article>
 
         <article className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-          <h2 className="text-lg font-semibold">Early-access contact</h2>
+          <h2 className="text-lg font-semibold">Contact us</h2>
           <p className="mt-2 text-sm text-muted">
-            A dedicated production support inbox is <strong>not live yet</strong>. For early-access
-            product updates, use the{" "}
+            Email{" "}
+            <a
+              href="mailto:support@trioscoach.com"
+              className="font-medium text-accent hover:text-accent-hover"
+            >
+              support@trioscoach.com
+            </a>{" "}
+            with questions, bugs, account problems or privacy requests. For early-access
+            updates, join the{" "}
             <Link href="/early-access" className="font-medium text-accent hover:text-accent-hover">
               waitlist
             </Link>
-            . For bugs or account issues while testing staging, include the details below when you
-            reach us through channels we publish as they come online — we will not pretend{" "}
-            <span className="font-mono text-xs">hello@trios.training</span> is a monitored production
-            mailbox today.
+            .
           </p>
         </article>
 
         <article className="rounded-2xl border border-border bg-card p-6 shadow-sm">
-          <h2 className="text-lg font-semibold">Staging app</h2>
+          <h2 className="text-lg font-semibold">The app</h2>
           <p className="mt-2 text-sm text-muted">
-            Secondary link to the current build (staging until a production domain ships):
+            Open TriOS in your browser:
           </p>
           <a
             href={APP_URL}
@@ -87,7 +91,7 @@ export default function SupportPage() {
             rel="noopener noreferrer"
             className="mt-4 inline-flex rounded-full border border-border px-5 py-2.5 text-sm font-semibold text-foreground hover:border-accent/50"
           >
-            Open TriOS app (staging)
+            Open TriOS app
           </a>
         </article>
 
@@ -97,7 +101,7 @@ export default function SupportPage() {
             <li>What you expected vs. what happened</li>
             <li>Browser or device, and approximate time (America/Denver if possible)</li>
             <li>Whether the issue blocks training for the day</li>
-            <li>Whether you were on the waitlist, staging app, or both</li>
+            <li>Whether you were on the waitlist, the app, or both</li>
           </ul>
         </article>
       </div>
