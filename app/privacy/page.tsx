@@ -16,7 +16,7 @@ export default function PrivacyPage() {
       <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">
         Privacy
       </h1>
-      <p className="mt-2 text-sm text-muted">Last updated: October 24, 2026</p>
+      <p className="mt-2 text-sm text-muted">Last updated: December 14, 2026</p>
 
       <div className="mt-8 space-y-5 text-sm text-muted">
         <p>
@@ -78,8 +78,11 @@ export default function PrivacyPage() {
 
         <h2 className={heading}>Coach and AI</h2>
         <p>
-          Coach sends information about you to a third-party AI model provider
-          only when you ask it a question. Coach can read your daily Apple
+          Coach is powered by outside AI services. Only when you ask it a
+          question, it sends xAI your question with your training plan, workouts,
+          check-ins and recent Coach messages, and sends TypeSafe the question
+          alone to sort what kind of question it is. If you ask TriOS to read a
+          report you uploaded, that report goes to xAI to read the numbers. Coach can read your daily Apple
           Health readings unless you turn that off in Settings in the iPhone
           app. When it is off, those readings, and earlier Coach replies from
           your other chats, are left out of what Coach is sent. Lab measurements
@@ -91,7 +94,7 @@ export default function PrivacyPage() {
         <h2 className={heading}>Who else handles your data</h2>
         <p>
           We use hosting and database providers to run the website and app, and
-          an AI model provider for Coach as described above. They process data
+          the AI services described above (xAI and TypeSafe). They process data
           only to provide those services to us. When you connect a device or
           service such as Apple Health, Garmin or Strava, it connects only with
           your authorization, and you can disconnect it at any time.
